@@ -2,6 +2,7 @@
 * `/ping <name>` - (ping.others) - Ping someone.
 * `/pingreload` - (ping.reload) - Reload config.
 * (ping.exempt) - Exempt from being a ping target.
+* (ping.ignoreexempt) - Ignore or bypass exemption.
 
 <hr>
 
