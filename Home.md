@@ -1,4 +1,4 @@
-This is a minimalist plugin with exactly one function: allows players to check their in-game ping with /ping. Nothing fancy or complicated is involved. It only does the simplest task you ask for, and hence the performance (and name). <br>
+This is a lightweight plugin with exactly one function: enables the checking of in-game ping with /ping. Nothing fancy or complicated is involved. What it does is only the simplest task you ever ask for, hence the performance and size. <br>
 
 <hr>
 
