@@ -1,8 +1,10 @@
-* `/ping` - (ping.self) - Ping yourself.
-* `/ping <name>` - (ping.others) - Ping someone.
-* `/pingreload` - (ping.reload) - Reload config.
-* (ping.exempt) - Exempt from being a ping target.
-* (ping.ignoreexempt) - Ignore or bypass exemption.
+* `/ping` - `ping.self` - Ping yourself.
+* `/ping <name>` - `ping.others` - Ping someone.
+* `/pingreload` - `ping.reload` - Reload config.
+* `(none)` - `ping.exempt` - Exempt from being a ping target.
+* `(none)` - `ping.ignoreexempt` - Ignore or bypass exemption.
+
+`ping.*` is by default granted to OPs.
 
 <hr>
 
